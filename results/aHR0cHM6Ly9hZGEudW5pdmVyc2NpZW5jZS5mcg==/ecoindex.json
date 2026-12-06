@@ -3,15 +3,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://ada.universcience.fr",
-        "size": 1043.541,
+        "size": 1044.478,
         "nodes": 285,
-        "requests": 62,
+        "requests": 63,
         "grade": "C",
-        "score": 69.0,
-        "ges": 1.62,
-        "water": 2.43,
+        "score": 68.0,
+        "ges": 1.64,
+        "water": 2.46,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-29 05:04:26.106707",
+        "date": "2026-12-06 05:22:28.277539",
         "page_type": null
     }
 ]
